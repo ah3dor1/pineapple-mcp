@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "pineapple-mcp": {
+      "command": "pineapple-mcp",
+      "args": [
+        "serve",
+        "--stdio",
+        "--target",
+        "roblox,blender"
+      ]
+    }
+  }
+}

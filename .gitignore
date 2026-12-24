@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets: API keys and tokens belong in the environment, never in the repo
+.env
+.env.*
+!.env.example
+
+# Local config can carry Wine paths, commands and env blocks with secrets
+pineapple-mcp.config.json
+better-mcp.config.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local agent and editor state
+.freebuff/
+.agents/*.local.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Scratch files from local checks
+.tmp-*/

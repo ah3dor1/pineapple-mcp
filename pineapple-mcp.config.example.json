@@ -1,0 +1,27 @@
+{
+  "targets": {
+    "roblox": {
+      "enabled": true
+    },
+    "blender": {
+      "enabled": false
+    }
+  },
+  "backends": {
+    "roblox": {
+      "command": "wine",
+      "args": [
+        "/home/<user>/.var/app/org.vinegarhq.Vinegar/data/vinegar/versions/<version>/StudioMCP.exe"
+      ],
+      "env": {
+        "WINEPREFIX": "/home/<user>/.var/app/org.vinegarhq.Vinegar/data/vinegar/prefixes/studio",
+        "WINEDEBUG": "-all"
+      }
+    }
+  },
+  "httpPort": 8787,
+  "host": "127.0.0.1",
+  "logLevel": "info",
+  "waitForStudioMs": 15000,
+  "callTimeoutMs": 300000
+}
